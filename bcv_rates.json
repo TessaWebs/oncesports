@@ -1,15 +1,15 @@
 ﻿{
-    "usd":  938.4037,
-    "usd_raw":  "938,40370000",
-    "usd_formatted":  "938,40",
-    "fecha_valor":  "Jueves, 10 Diciembre 2026",
-    "fecha_valor_iso":  "2026-12-10T00:00:00-04:00",
-    "ultima_consulta":  "2026-12-10T03:50:11+00:00",
+    "usd":  939.3233,
+    "usd_raw":  "939,32330000",
+    "usd_formatted":  "939,32",
+    "fecha_valor":  "Viernes, 11 Diciembre 2026",
+    "fecha_valor_iso":  "2026-12-11T00:00:00-04:00",
+    "ultima_consulta":  "2026-12-11T06:17:35+00:00",
     "fuente":  "Banco Central de Venezuela (https://www.bcv.org.ve/)",
     "otras_divisas":  {
-                          "yuan":  140.6312,
-                          "lira":  18.375,
-                          "euro":  1021.4524,
-                          "rublo":  11.4025
+                          "yuan":  140.6446,
+                          "lira":  18.3834,
+                          "euro":  1014.0371,
+                          "rublo":  11.4028
                       }
 }
